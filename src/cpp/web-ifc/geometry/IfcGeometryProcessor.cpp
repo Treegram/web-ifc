@@ -1739,7 +1739,7 @@ namespace webifc::geometry
             auto translation = glm::dmat4(1.0);
 
             // #1462 Reports having problems with this line, not sure why this is needed
-            translation = geom.Normalize();
+            //translation = geom.Normalize();
 
             _expressIDToGeometry[composedMesh.expressID] = geom;
 
